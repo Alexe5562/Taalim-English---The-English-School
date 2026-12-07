@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07152d">
+
+    <title>Create Your Account | Taalim English Morocco</title>
+
+    <link rel="icon" href="Moroccan%20Flag%20Education%20Emblem.png">
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+
+    <header class="signup-header">
+        <a href="index.html" class="brand">
+            <img src="Moroccan%20Flag%20Education%20Emblem.png"
+                 alt="Taalim English Morocco Logo">
+
+            <div class="brand-text">
+                <h1>Taalim English</h1>
+                <span>MOROCCO</span>
+            </div>
+        </a>
+
+        <div class="header-right">
+            <span>Already have an account?</span>
+            <a href="login.html">Log In</a>
+        </div>
+    </header>
+
+    <main class="signup-main">
+
+        <section class="signup-visual">
+            <div class="visual-overlay"></div>
+
+            <div class="visual-content">
+                <div class="visual-label">
+                    <span></span>
+                    WELCOME TO TAALIM ENGLISH
+                </div>
+
+                <h2>
+                    Your Journey.
+                    <span>Your Future.</span>
+                </h2>
+
+                <p>
+                    Build your confidence, discover new possibilities
+                    and connect with the world through English.
+                </p>
+
+                <div class="visual-emblem">
+                    <img src="Moroccan%20Flag%20Education%20Emblem.png"
+                         alt="Moroccan Education Emblem">
+                </div>
+
+                <div class="visual-footer">
+                    <span>LEARN. CONNECT. GROW.</span>
+                    <span>MADE WITH PRIDE IN MOROCCO 🇲🇦</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="signup-panel">
+
+            <div class="signup-container">
+
+                <div class="form-heading">
+
+                    <div class="form-logo">
+                        <img src="Moroccan%20Flag%20Education%20Emblem.png"
+                             alt="Taalim English Logo">
+                    </div>
+
+                    <span class="eyebrow">CREATE YOUR ACCOUNT</span>
+
+                    <h2>Join Taalim English.</h2>
+
+                    <p>
+                        Create your personal account and become
+                        part of our community.
+                    </p>
+
+                </div>
+
+                <form id="SignupForm">
+
+                    <div class="input-group">
+                        <label for="FullName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="FullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                            minlength="2"
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="Username">Username</label>
+
+                        <input
+                            type="text"
+                            id="Username"
+                            name="username"
+                            placeholder="Choose a username"
+                            autocomplete="username"
+                            required
+                            minlength="3"
+                            maxlength="20"
+                            pattern="[A-Za-z0-9_]+"
+                            title="Use letters, numbers and underscores only."
+                        >
+
+                        <small>Use letters, numbers and underscores only.</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="Email">Official Taalim English Email</label>
+
+                        <input
+                            type="email"
+                            id="Email"
+                            name="email"
+                            placeholder="example@taalimenglish.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <small>Your official email address must end in @taalimenglish.com.</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="RecoveryEmail">Recovery Gmail Address</label>
+
+                        <input
+                            type="email"
+                            id="RecoveryEmail"
+                            name="recoveryEmail"
+                            placeholder="example@gmail.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <small>
+                            This Gmail address will be used to log in and recover your account.
+                        </small>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="Password">Password</label>
+
+                        <input
+                            type="password"
+                            id="Password"
+                            name="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            required
+                            minlength="8"
+                        >
+
+                        <small>At least 8 characters.</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="ConfirmPassword">Confirm Password</label>
+
+                        <input
+                            type="password"
+                            id="ConfirmPassword"
+                            name="confirmPassword"
+                            placeholder="Enter your password again"
+                            autocomplete="new-password"
+                            required
+                            minlength="8"
+                        >
+                    </div>
+
+                    <div class="terms-group">
+                        <input
+                            type="checkbox"
+                            id="Terms"
+                            name="terms"
+                            required
+                        >
+
+                        <label for="Terms">
+                            I agree to the
+                            <a href="terms.html">Terms and Conditions</a>
+                            and
+                            <a href="privacy.html">Privacy Policy</a>.
+                        </label>
+                    </div>
+
+                    <button type="submit" id="CreateAccountButton">
+                        Create My Account
+                        <span>→</span>
+                    </button>
+
+                    <div class="form-divider">
+                        <span>ALREADY A MEMBER?</span>
+                    </div>
+
+                    <p class="login-prompt">
+                        Welcome back?
+                        <a href="login.html">Log in to your account</a>
+                    </p>
+
+                </form>
+
+                <div class="security-note">
+                    <span>🔒</span>
+                    Your account information will be protected.
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="signup-footer">
+        <span>© <span id="currentYear"></span> Taalim English Morocco</span>
+        <span>LEARN. CONNECT. GROW. 🇲🇦</span>
+    </footer>
+
+    <script type="module" src="signup.js"></script>
+
+    <script>
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>

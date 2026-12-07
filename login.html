@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07152d">
+
+    <title>Log In | Taalim English Morocco</title>
+
+    <link rel="icon" href="Moroccan%20Flag%20Education%20Emblem.png">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <header class="login-header">
+
+        <a href="index.html" class="brand">
+            <img src="Moroccan%20Flag%20Education%20Emblem.png"
+                 alt="Taalim English Morocco Logo">
+
+            <div class="brand-text">
+                <h1>Taalim English</h1>
+                <span>MOROCCO</span>
+            </div>
+        </a>
+
+        <div class="header-right">
+            <span>New to Taalim English?</span>
+            <a href="signup.html">Create Account</a>
+        </div>
+
+    </header>
+
+
+    <main class="login-main">
+
+        <section class="login-visual">
+
+            <div class="visual-overlay"></div>
+
+            <div class="visual-content">
+
+                <div class="visual-label">
+                    <span></span>
+                    WELCOME BACK
+                </div>
+
+                <h2>
+                    Your Journey.
+                    <span>Continues Here.</span>
+                </h2>
+
+                <p>
+                    Pick up where you left off. Keep learning,
+                    building confidence and discovering new
+                    opportunities through English.
+                </p>
+
+                <div class="visual-emblem">
+                    <img src="Moroccan%20Flag%20Education%20Emblem.png"
+                         alt="Moroccan Education Emblem">
+                </div>
+
+                <div class="visual-footer">
+                    <span>LEARN. CONNECT. GROW.</span>
+                    <span>MADE WITH PRIDE IN MOROCCO 🇲🇦</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="login-panel">
+
+            <div class="login-container">
+
+                <div class="form-heading">
+
+                    <div class="form-logo">
+                        <img src="Moroccan%20Flag%20Education%20Emblem.png"
+                             alt="Taalim English Logo">
+                    </div>
+
+                    <span class="eyebrow">YOUR PERSONAL ACCOUNT</span>
+
+                    <h2>Welcome Back.</h2>
+
+                    <p>
+                        Log in to continue your Taalim English journey.
+                    </p>
+
+                </div>
+
+
+                <form id="LoginForm">
+
+                    <div class="input-group">
+
+                        <label for="Email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="Email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="Password">Password</label>
+
+                        <input
+                            type="password"
+                            id="Password"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="login-options">
+
+                        <label class="remember-option">
+                            <input type="checkbox" id="RememberMe">
+                            <span>Remember me</span>
+                        </label>
+
+                    </div>
+
+
+                    <button type="submit" id="LoginButton">
+                        Log In to My Account
+                        <span>→</span>
+                    </button>
+
+
+                    <div class="support-prompt">
+                        <p>
+                            Having trouble signing in?
+                            <a href="contact.html">Contact Support</a>
+                        </p>
+                    </div>
+
+
+                    <div class="form-divider">
+                        <span>NEW TO TAALIM ENGLISH?</span>
+                    </div>
+
+
+                    <p class="signup-prompt">
+                        Don't have an account?
+                        <a href="signup.html">Create one today</a>
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="login-footer">
+        <span>© <span id="currentYear"></span> Taalim English Morocco</span>
+        <span>LEARN. CONNECT. GROW. 🇲🇦</span>
+    </footer>
+
+
+    <script>
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+    </script>
+
+    <script type="module" src="login.js"></script>
+
+</body>
+</html>

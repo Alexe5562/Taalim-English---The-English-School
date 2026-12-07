@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Taalim English Morocco</title>
+
+    <link rel="stylesheet" href="contact.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="contact-header">
+
+        <a href="index.html" class="brand">
+            <img src="Moroccan%20Flag%20Education%20Emblem.png" alt="Taalim English Morocco Logo">
+
+            <div class="brand-text">
+                <span>TAALIM ENGLISH</span>
+                <small>MOROCCO</small>
+            </div>
+        </a>
+
+        <nav class="header-navigation">
+            <a href="index.html">Home</a>
+            <a href="home.html">My Account</a>
+            <a href="login.html">Sign In</a>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="contact-main">
+
+        <section class="contact-hero">
+
+            <span class="eyebrow">WE'RE HERE TO HELP</span>
+
+            <h1>Let's start a <span>conversation.</span></h1>
+
+            <p>
+                Have a question, need assistance, or want to learn more
+                about Taalim English Morocco? We'd love to hear from you.
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT FORM -->
+
+        <section class="contact-content">
+
+            <div class="contact-information">
+
+                <span class="section-label">GET IN TOUCH</span>
+
+                <h2>We're always happy to help.</h2>
+
+                <p>
+                    Send us a message and our team will do its best
+                    to get back to you.
+                </p>
+
+                <div class="information-card">
+
+                    <div class="information-icon">✉</div>
+
+                    <div>
+                        <h3>Email Support</h3>
+                        <p>taalimenglishschool@gmail.com</p>
+                    </div>
+
+                </div>
+
+                <div class="information-card">
+
+                    <div class="information-icon">🇲🇦</div>
+
+                    <div>
+                        <h3>Our Identity</h3>
+                        <p>Proudly made in Morocco.</p>
+                    </div>
+
+                </div>
+
+                <div class="contact-decoration">
+                    LEARN. CONNECT. GROW.
+                </div>
+
+            </div>
+
+
+            <div class="contact-form-container">
+
+                <div class="form-heading">
+
+                    <span class="section-label">CONTACT FORM</span>
+
+                    <h2>Send us a message</h2>
+
+                    <p>Fill in the details below to contact our team.</p>
+
+                </div>
+
+
+                <form id="ContactForm">
+
+                    <div class="form-group">
+
+                        <label for="FullName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="FullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="Email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="Email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            maxlength="254"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="Subject">Subject</label>
+
+                        <select id="Subject" name="subject" required>
+
+                            <option value="" disabled selected>
+                                Select a subject
+                            </option>
+
+                            <option value="General Inquiry">General Inquiry</option>
+                            <option value="Technical Support">Technical Support</option>
+                            <option value="Account Assistance">Account Assistance</option>
+                            <option value="Courses and Programs">Courses and Programs</option>
+                            <option value="Feedback">Feedback</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="Message">Your Message</label>
+
+                        <textarea
+                            id="Message"
+                            name="message"
+                            placeholder="Tell us how we can help you..."
+                            rows="6"
+                            maxlength="5000"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="form-footer">
+
+                        <p>
+                            By submitting this form, you agree to our
+                            <a href="privacy.html">Privacy Policy</a>.
+                        </p>
+
+                        <button type="submit" id="SendMessageButton">
+                            <span>Send Message</span>
+                            <span class="button-arrow">→</span>
+                        </button>
+
+                    </div>
+
+
+                    <div
+                        id="ContactStatus"
+                        class="contact-status"
+                        role="status"
+                        aria-live="polite"
+                    ></div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="contact-footer">
+
+        <div class="footer-brand">
+            <img src="Moroccan%20Flag%20Education%20Emblem.png" alt="Taalim English Morocco">
+            <span>Taalim English Morocco</span>
+        </div>
+
+        <p>
+            Learn. Connect. Grow. Made with pride in Morocco 🇲🇦
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html">Privacy</a>
+        </div>
+
+        <p class="copyright">
+            © <span id="CurrentYear"></span> Taalim English Morocco. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script type="module" src="contact.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07152d">
+
+    <title>Owner Dashboard | Taalim English Morocco</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div class="brand">
+                <img src="Moroccan Flag Education Emblem.png" alt="Taalim English Logo">
+
+                <div class="brand-text">
+                    <h2>Taalim English</h2>
+                    <span>MOROCCO</span>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <div class="admin-label">
+                    <span class="status-dot"></span>
+                    Owner Panel
+                </div>
+
+                <button id="LogoutButton" class="logout-button">
+                    Log Out
+                </button>
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME -->
+        <div class="welcome-banner">
+
+            <div>
+                <span class="welcome-label">ADMINISTRATION CENTER</span>
+                <h1>Welcome back, Owner!</h1>
+                <p>Manage your members and communicate with your community.</p>
+            </div>
+
+            <div class="welcome-decoration">✦</div>
+
+        </div>
+
+
+        <!-- CONTACT NOTIFICATION BAR -->
+        <section class="notification-bar" id="ContactNotificationBar">
+
+            <div class="notification-icon">🔔</div>
+
+            <div class="notification-content">
+                <h3>Contact Notifications</h3>
+                <p id="NotificationMessage">
+                    You're all caught up! New contact messages will appear here.
+                </p>
+            </div>
+
+            <div class="notification-count" id="NotificationCount">
+                0 New
+            </div>
+
+        </section>
+
+
+        <!-- MAIN WORKSPACE -->
+        <main class="main-workspace">
+
+            <!-- REPLY CENTER -->
+            <div class="workspace-card reply-card">
+
+                <div class="card-heading">
+                    <div class="heading-icon">✉</div>
+
+                    <div>
+                        <h2>Reply Center</h2>
+                        <p>Send personalized emails to your members.</p>
+                    </div>
+                </div>
+
+                <form id="ReplyForm">
+
+                    <div class="form-group">
+                        <label for="RecipientEmail">Recipient Email</label>
+                        <input
+                            type="email"
+                            id="RecipientEmail"
+                            placeholder="Enter recipient email..."
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ReplySubject">Email Subject</label>
+                        <input
+                            type="text"
+                            id="ReplySubject"
+                            placeholder="Enter email subject..."
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ReplyMessage">Your Message</label>
+                        <textarea
+                            id="ReplyMessage"
+                            rows="7"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" id="SendReplyButton" class="send-button">
+                        Send Reply
+                        <span>➜</span>
+                    </button>
+
+                    <p id="ReplyStatus" class="reply-status"></p>
+
+                </form>
+
+            </div>
+
+
+            <!-- REGISTERED USERS -->
+            <div class="workspace-card users-card">
+
+                <div class="card-heading">
+                    <div class="heading-icon">♙</div>
+
+                    <div>
+                        <h2>Registered Users</h2>
+                        <p>Select a member to prepare a reply.</p>
+                    </div>
+                </div>
+
+                <div class="user-search">
+                    <input
+                        type="search"
+                        id="UserSearch"
+                        placeholder="Search members..."
+                    >
+                </div>
+
+                <div class="users-list" id="UsersList">
+
+                    <div class="users-empty">
+                        <span>♙</span>
+                        <h3>Loading Members...</h3>
+                        <p>Your registered members will appear here.</p>
+                    </div>
+
+                </div>
+
+                <div class="users-footer">
+                    <span>Member Directory</span>
+                    <span id="UserCount">— Members</span>
+                </div>
+
+            </div>
+
+        </main>
+
+
+        <!-- EMAIL CONTACT BOX -->
+        <section class="email-contact-section">
+
+            <div class="email-contact-header">
+
+                <div class="card-heading">
+                    <div class="heading-icon">📥</div>
+
+                    <div>
+                        <h2>Email Contact Box</h2>
+                        <p>All messages received through your Contact page.</p>
+                    </div>
+                </div>
+
+                <span class="contact-box-count" id="ContactMessageCount">
+                    0 Messages
+                </span>
+
+            </div>
+
+
+            <div class="email-contact-content">
+
+                <!-- CONTACT MESSAGE LIST -->
+                <div class="contact-list-panel">
+
+                    <div class="contact-list-heading">
+                        <h3>Received Messages</h3>
+                    </div>
+
+                    <div class="contact-message-list" id="ContactMessageList">
+
+                        <div class="contact-empty">
+                            <span>✉</span>
+                            <h3>No Messages Yet</h3>
+                            <p>New contact submissions will appear here.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SELECTED CONTACT MESSAGE -->
+                <div class="contact-detail-panel" id="ContactMessageDetails">
+
+                    <div class="contact-detail-empty">
+                        <div class="detail-icon">📨</div>
+
+                        <h3>Select a Message</h3>
+
+                        <p>
+                            Choose a contact submission from the list
+                            to view the sender's information and message.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <div class="bottom-workspace">
+
+            <div class="workspace-card overview-card">
+                <div class="bottom-icon">♙</div>
+                <div>
+                    <span>Total Members</span>
+                    <h2 id="TotalMembers">—</h2>
+                </div>
+            </div>
+
+            <div class="workspace-card overview-card">
+                <div class="bottom-icon">✉</div>
+                <div>
+                    <span>Contact Messages</span>
+                    <h2 id="TotalMessages">—</h2>
+                </div>
+            </div>
+
+            <div class="workspace-card overview-card">
+                <div class="bottom-icon">●</div>
+                <div>
+                    <span>Platform Status</span>
+                    <h2 class="online-status">Online</h2>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>© 2026 Taalim English Morocco. All rights reserved.</p>
+            <span>Owner Administration Panel</span>
+        </footer>
+
+    </div>
+
+
+    <script type="module" src="dashboard.js"></script>
+    <script type="module" src="reply-center.js"></script>
+</body>
+</html>
